@@ -1,0 +1,16 @@
+[
+  {
+    "prenom": "Marie",
+    "nom": "Koné",
+    "table": "1",
+    "place": 4,
+    "tablemates": ["Amadou Traoré", "Aïssata Koné", "Pierre Diallo"]
+  },
+  {
+    "prenom": "Yves",
+    "nom": "Kouadio",
+    "table": "2",
+    "place": 1,
+    "tablemates": ["Fatou B.", "Kpéto Adjé"]
+  }
+]

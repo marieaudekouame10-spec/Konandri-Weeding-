@@ -1,0 +1,19 @@
+/* Styles pour la section Trouver ma place - mobile-first */
+.find-seat{padding:1rem;background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(250,250,250,0.9));border-radius:12px;margin-top:1rem}
+.find-seat h2{font-size:1.1rem;margin:0 0 .5rem}
+.fs-intro p{margin:0 0 .75rem;color:var(--muted)}
+.fs-search{display:flex;gap:.5rem;align-items:center}
+#fs-input{flex:1;padding:.75rem 1rem;border-radius:10px;border:1px solid #eee;font-size:1rem;background:white}
+.fs-suggestions{list-style:none;padding:0;margin:.5rem 0 0 0;display:block}
+.fs-suggestions li{padding:.6rem .8rem;border-radius:10px;background:rgba(0,0,0,0.03);margin-bottom:.4rem;cursor:pointer}
+.fs-suggestions li:hover{background:rgba(0,0,0,0.06)}
+.fs-result{margin-top:1rem;padding:1rem;border-radius:10px;background:linear-gradient(180deg,#fff,#fff0)}
+.fs-greeting{font-weight:700;margin-bottom:.5rem}
+.fs-placement{font-size:0.95rem;margin-bottom:.5rem}
+.fs-neighbors ul{margin:0;padding-left:1rem}
+.fs-map{margin-top:0.75rem;border-radius:8px;overflow:hidden;background:linear-gradient(180deg,rgba(255,250,240,0.6),transparent);padding:.5rem}
+svg#garden-map{width:100%;height:160px}
+svg .table{fill:var(--ivory);stroke:rgba(200,160,80,0.2);stroke-width:2;transition:all .3s ease}
+svg .table.highlight{fill:var(--coral);stroke:var(--gold);r:44}
+.hidden{display:none}
+.muted{color:var(--muted);font-size:0.9rem}

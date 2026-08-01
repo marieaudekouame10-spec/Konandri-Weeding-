@@ -6,6 +6,7 @@
   <title>Yoane & Marie-Aude — Site compagnon</title>
   <meta name="description" content="Site compagnon de mariage - Yoane & Marie-Aude. Guide interactif mobile-first, léger et élégant." />
   <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/finding-seat.css">
 </head>
 <body>
   <main class="hero" role="main" aria-labelledby="couple-name">
@@ -59,6 +60,38 @@
       </a>
     </nav>
 
+    <!-- Section Trouver ma place -->
+    <section id="find-seat" class="find-seat" aria-labelledby="find-seat-title">
+      <h2 id="find-seat-title">Trouver ma place</h2>
+
+      <div class="fs-intro">
+        <p>Recherchez votre nom (prénom, nom ou les deux). La recherche tolère les fautes légères et les accents.</p>
+      </div>
+
+      <div class="fs-search">
+        <label for="fs-input" class="sr-only">Recherche d'invité</label>
+        <input id="fs-input" type="search" inputmode="search" placeholder="Tapez votre prénom et/ou nom..." autocomplete="off" aria-autocomplete="list" aria-controls="fs-suggestions" />
+        <ul id="fs-suggestions" role="listbox" class="fs-suggestions" aria-live="polite"></ul>
+      </div>
+
+      <div id="fs-result" class="fs-result hidden" aria-live="polite">
+        <div class="fs-greeting" id="fs-greeting"></div>
+        <div class="fs-placement" id="fs-placement"></div>
+        <div class="fs-neighbors" id="fs-neighbors"></div>
+        <div class="fs-map" id="fs-map" aria-hidden="false">
+          <svg id="garden-map" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid meet">
+            <circle cx="120" cy="150" r="36" class="table" data-table="1" />
+            <circle cx="300" cy="100" r="36" class="table" data-table="2" />
+            <circle cx="480" cy="150" r="36" class="table" data-table="3" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="fs-footer">
+        <p class="muted">Si votre nom n'apparaît pas, contactez un(e) administrateur·rice.</p>
+      </div>
+    </section>
+
     <div class="note">Optimisé pour mobile et connexions lentes — images chargées en différé.</div>
   </section>
 
@@ -67,5 +100,6 @@
   </footer>
 
   <script src="/js/app.js" defer></script>
+  <script src="/js/finding-seat.js" defer></script>
 </body>
 </html>
